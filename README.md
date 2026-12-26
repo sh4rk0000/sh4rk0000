@@ -1,17 +1,1 @@
-<div align="center">
-
-<a href="https://phenom-ai.dev"><img src="assets/c-shark.svg" width="100%" alt="sh4rk0, maker of PhenomAI. phenom-ai.dev"/></a>
-
-### I build [PhenomAI](https://phenom-ai.dev)
-
-The coding and security agent for your terminal, VS Code and browser.
-
-<a href="https://app.phenom-ai.dev/signup"><img src="assets/btn-start.svg" height="44" alt="Start free"/></a>
-<a href="https://phenom-ai.dev/download"><img src="assets/btn-cli.svg" height="44" alt="Install the CLI"/></a>
-<a href="https://phenom-ai.dev/docs/"><img src="assets/btn-docs.svg" height="44" alt="Docs"/></a>
-
-<br/>
-
-<a href="https://phenom-ai.dev"><img src="assets/b-terminal.svg" width="100%" alt="PhenomAI in the terminal: it finds a path traversal in an upload handler, fixes it, and the test passes."/></a>
-
-</div>
+<p align="center"><img align="top" src="assets/1-surface.svg" width="100%" alt="sh4rk0. Rust, Python and C#. Self-taught."/><img align="top" src="assets/2-shoal.svg" width="100%" alt="What I swim with: Rust, Python, C#, C, C++, TypeScript, React, Next.js, Tailwind, Git, Linux, Docker"/><a href="https://github.com/sh4rk0000/EDA"><img align="top" src="assets/3-project.svg" width="100%" alt="EasyDataAI: a single-binary, self-hosted data platform written from scratch in Rust, with its own search engine and vector search. Release soon."/></a><a href="https://github.com/sh4rk0000?tab=repositories"><img align="top" src="assets/4-abyss.svg" width="100%" alt="You reached the bottom. The rest of my work is in my repos."/></a></p>
